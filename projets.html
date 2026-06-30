@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets — Bouaaza Travaux Professionnels</title>
+  <meta name="description" content="Découvrez nos réalisations : rénovations complètes, salles de bain, peintures décoratives, carrelage et plus encore." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/projets.css" />
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav id="main-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Bouaaza</span>
+        <span class="logo-sub">Travaux Professionnels</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== PAGE HEADER ====== -->
+  <header class="page-header">
+    <div class="container">
+      <span class="section-label">Réalisations</span>
+      <h1 data-animate>Nos chantiers,<br>notre fierté</h1>
+      <p data-animate data-delay="100">Chaque projet est une collaboration. Voici une sélection de nos réalisations récentes — appartements, maisons, bureaux — partout en Île-de-France.</p>
+    </div>
+  </header>
+
+  <!-- ====== STATS ====== -->
+  <div class="project-stats">
+    <div class="container stats-row">
+      <div class="stat-item" data-animate>
+        <span class="stat-num">350+</span>
+        <span class="stat-label">Chantiers réalisés</span>
+      </div>
+      <div class="stat-item" data-animate data-delay="100">
+        <span class="stat-num">15</span>
+        <span class="stat-label">Ans d'expérience</span>
+      </div>
+      <div class="stat-item" data-animate data-delay="200">
+        <span class="stat-num">98%</span>
+        <span class="stat-label">Clients satisfaits</span>
+      </div>
+      <div class="stat-item" data-animate data-delay="300">
+        <span class="stat-num">12</span>
+        <span class="stat-label">Artisans experts</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== FILTER + GALLERY ====== -->
+  <div class="filter-section">
+    <div class="container">
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-btn active" data-filter="all">Tous les projets</button>
+        <button class="filter-btn" data-filter="renovation">Rénovation complète</button>
+        <button class="filter-btn" data-filter="peinture">Peinture</button>
+        <button class="filter-btn" data-filter="sdb">Salle de bain</button>
+        <button class="filter-btn" data-filter="cloisons">Cloisons</button>
+        <button class="filter-btn" data-filter="carrelage">Carrelage & Sols</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="section projects-section">
+    <div class="container">
+      <div class="masonry-grid" id="masonry">
+
+        <div class="masonry-item" data-cat="renovation" data-animate>
+          <div class="masonry-img tall">🏠<span>RÉNOVATION</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Rénovation complète</span>
+            <h3>Appartement Haussmannien</h3>
+            <p>120m² — Paris 11e · 2023</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="sdb" data-animate data-delay="100">
+          <div class="masonry-img short">🚿<span>SALLE DE BAIN</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Salle de bain</span>
+            <h3>Douche italienne sur-mesure</h3>
+            <p>Vincennes · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="peinture" data-animate data-delay="200">
+          <div class="masonry-img medium">🎨<span>PEINTURE</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Peinture décorative</span>
+            <h3>Béton ciré salon & cuisine</h3>
+            <p>Neuilly-sur-Seine · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="cloisons" data-animate>
+          <div class="masonry-img medium">🏗️<span>CLOISONS</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Cloisons & Plâtrerie</span>
+            <h3>Création d'un bureau open-space</h3>
+            <p>La Défense · 2023</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="renovation" data-animate data-delay="100">
+          <div class="masonry-img tall">🏡<span>MAISON</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Rénovation complète</span>
+            <h3>Maison individuelle 180m²</h3>
+            <p>Versailles · 2023</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="carrelage" data-animate data-delay="200">
+          <div class="masonry-img short">🪵<span>CARRELAGE</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Carrelage & Sols</span>
+            <h3>Grand format 120×60 cm</h3>
+            <p>Boulogne-Billancourt · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="peinture" data-animate>
+          <div class="masonry-img short">🖌️<span>PEINTURE</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Peinture intérieure</span>
+            <h3>Studio complet — finition velours</h3>
+            <p>Paris 15e · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="sdb" data-animate data-delay="100">
+          <div class="masonry-img medium">🛁<span>SALLE DE BAIN</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Salle de bain</span>
+            <h3>Rénovation totale avec baignoire îlot</h3>
+            <p>Saint-Germain-en-Laye · 2023</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="carrelage" data-animate data-delay="200">
+          <div class="masonry-img medium">🪟<span>SOL & MUR</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Carrelage mural</span>
+            <h3>Faïence marbre effet cuisine</h3>
+            <p>Levallois-Perret · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="renovation" data-animate>
+          <div class="masonry-img short">🏢<span>BUREAUX</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Local commercial</span>
+            <h3>Aménagement cabinet médical</h3>
+            <p>Paris 8e · 2024</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="cloisons" data-animate data-delay="100">
+          <div class="masonry-img tall">🏗️<span>ISOLATION</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Isolation & cloisons</span>
+            <h3>Isolation phonique appartement</h3>
+            <p>Montreuil · 2023</p>
+          </div>
+        </div>
+
+        <div class="masonry-item" data-cat="peinture" data-animate data-delay="200">
+          <div class="masonry-img short">🎭<span>DÉCORATIF</span></div>
+          <div class="masonry-overlay">
+            <span class="proj-cat">Enduit tadelakt</span>
+            <h3>Tadelakt hammam privatif</h3>
+            <p>Paris 16e · 2024</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURED PROJECT ====== -->
+  <section class="featured-project">
+    <div class="container featured-inner">
+      <div data-animate>
+        <div class="featured-label">⭐ Projet phare</div>
+        <h2>Rénovation complète — Loft 200m²</h2>
+        <p>Un loft industriel transformé en habitation moderne et lumineuse. Cloisons, peinture, parquet, salle de bain et cuisine intégralement refaits en 6 semaines.</p>
+        <div class="project-meta">
+          <div class="meta-item">
+            <div class="meta-label">Localisation</div>
+            <div class="meta-value">Paris 10e, France</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Surface</div>
+            <div class="meta-value">200 m²</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Durée</div>
+            <div class="meta-value">6 semaines</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Prestations</div>
+            <div class="meta-value">Tout corps d'état</div>
+          </div>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Lancer mon projet similaire</a>
+      </div>
+      <div class="featured-img-grid" data-animate data-delay="200">
+        <div class="feat-img big">🏭<span>AVANT</span></div>
+        <div class="feat-img small">🏠<span>APRÈS</span></div>
+        <div class="feat-img small">🎨<span>DÉTAIL</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-label">Témoignages</span>
+        <h2 class="section-title" data-animate>Ce que disent nos clients</h2>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card" data-animate>
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Travaux réalisés avec soin et dans les délais. L'équipe a été très professionnelle et propre. Je recommande vivement pour tous vos travaux de rénovation."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">MF</div>
+            <div>
+              <div class="testi-name">Marie F.</div>
+              <div class="testi-loc">Paris 11e — Rénovation appartement</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card" data-animate data-delay="100">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Devis précis, aucune surprise. La salle de bain est magnifique. La douche italienne est exactement ce qu'on voulait. Merci à toute l'équipe !"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KL</div>
+            <div>
+              <div class="testi-name">Karim & Leila</div>
+              <div class="testi-loc">Vincennes — Salle de bain</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card" data-animate data-delay="200">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"J'ai fait appel à Bouaaza pour une rénovation complète de ma maison. Résultat bluffant, rapport qualité-prix excellent et une équipe à l'écoute."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SB</div>
+            <div>
+              <div class="testi-name">Sophie B.</div>
+              <div class="testi-loc">Versailles — Maison 180m²</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA ====== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 data-animate>Votre projet sera notre prochaine réalisation</h2>
+      <p data-animate data-delay="100">Prenez contact dès aujourd'hui pour discuter de votre chantier. Echange sans engagement.</p>
+      <div class="cta-actions" data-animate data-delay="200">
+        <a href="contact.html" class="btn btn-white">Nous contacter</a>
+        <a href="tel:+33600000000" class="btn btn-outline">📞 Appeler maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-name">Bouaaza</span>
+            <span class="logo-sub">Travaux Professionnels</span>
+          </div>
+          <p>Artisans qualifiés pour tous vos travaux de rénovation, aménagement et embellissement de votre habitat.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item"><span class="icon">📞</span><span>+33 6 00 00 00 00</span></div>
+          <div class="footer-contact-item"><span class="icon">✉️</span><span>contact@bouaaza-travaux.fr</span></div>
+          <div class="footer-contact-item"><span class="icon">📍</span><span>Île-de-France & région parisienne</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Bouaaza Travaux Professionnels. Tous droits réservés.</p>
+        <p>SIRET : 000 000 000 00000 · RGE certifié</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.masonry-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        items.forEach(item => {
+          if (filter === 'all' || item.dataset.cat === filter) {
+            item.style.display = 'block';
+            item.style.animation = 'fadeUp 0.4s ease both';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
